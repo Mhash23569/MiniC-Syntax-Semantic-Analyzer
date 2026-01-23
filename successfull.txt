@@ -1,0 +1,11 @@
+{
+    PuraNum a;
+    PuraNum b;
+
+    a = 10;
+    b = 20;
+
+    AgarTo (a < b) {
+        ConsoleParLikho("Condition is true");
+    }
+}
